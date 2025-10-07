@@ -13,6 +13,9 @@ namespace CorporatePolymorphism
             hrRep.Work();
             hrRep.SubmitDailyReport();
             Console.WriteLine();
+
+            Employee employee1 = new Engineer();
+            employee1.SubmitDailyReport();
         }
     }
 }
