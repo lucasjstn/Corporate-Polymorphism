@@ -10,5 +10,12 @@ namespace CorporatePolymorphism
         {
             Console.WriteLine("Employee is working");
         }
+
+        public void ClockIn()
+        {
+            Console.WriteLine("Clock in");
+        }
+
+
     }
 }
