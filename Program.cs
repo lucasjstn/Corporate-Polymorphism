@@ -38,6 +38,13 @@ namespace CorporatePolymorphism
             {
                 Console.WriteLine("Downcast failed");
             }
+
+            List<Employee> employees = new List<Employee>();
+            employees.Add(hrRep);
+            employees.Add(employee1);
+            employees.Add(employee2);
+            employees.Add(employee3);
+            employees.Add(engineer1);
         }
     }
 }
