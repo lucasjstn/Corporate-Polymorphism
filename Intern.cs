@@ -6,7 +6,7 @@ namespace CorporatePolymorphism
     {
         public override void SubmitDailyReport()
         {
-            throw new NotImplementedException();
+            Console.WriteLine("Intern submits daily report");
         }
 
         public override void Work()
