@@ -28,6 +28,16 @@ namespace CorporatePolymorphism
             employee3.ClockIn();
             employee3.Work();
             employee3.SubmitDailyReport();
+
+            Engineer engineer1 = employee1 as Engineer;
+            if (engineer1 != null)
+            {
+                engineer1.SubmitDailyReport();
+            }
+            else
+            {
+                Console.WriteLine("Downcast failed");
+            }
         }
     }
 }
