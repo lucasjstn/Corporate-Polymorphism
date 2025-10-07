@@ -15,7 +15,5 @@ namespace CorporatePolymorphism
         {
             Console.WriteLine("Clock in");
         }
-
-
     }
 }

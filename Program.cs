@@ -5,6 +5,14 @@ namespace CorporatePolymorphism
 {
     class Program
     {
-        static void Main(string[] args) { }
+        static void Main(string[] args)
+        {
+            Employee hrRep = new HR();
+
+            hrRep.ClockIn();
+            hrRep.Work();
+            hrRep.SubmitDailyReport();
+            Console.WriteLine();
+        }
     }
 }
